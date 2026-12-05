@@ -12,8 +12,6 @@
 
 ## 安装
 
-当前是 v0.1.3 试用版，有 Apple 芯片 Mac、Intel Mac 和 Windows 三个安装包，在 [Releases](https://github.com/Keiiiiigo/niannian/releases) 下载，安装步骤写在发布页里。Intel 版只在 Apple 芯片 Mac 上用 Rosetta 转译测过，Windows 版还没在 Windows 上运行过。
-
 也可以从源码构建（需要 Node.js 22.12 及以上）：
 
 ```bash
